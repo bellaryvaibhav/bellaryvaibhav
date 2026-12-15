@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">Vaibhav — AI and Python developer</title>
+<desc id="desc">Light lavender gradient banner with abstract violet and teal shapes.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8f7ff"/><stop offset="1" stop-color="#e8f7fb"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#7847d8"/><stop offset="1" stop-color="#0796a8"/></linearGradient>
+  <filter id="blur"><feGaussianBlur stdDeviation="35"/></filter>
+</defs>
+<rect width="1200" height="340" rx="26" fill="url(#bg)"/>
+<circle cx="1020" cy="80" r="150" fill="#a88aff" opacity=".32" filter="url(#blur)"/>
+<circle cx="880" cy="300" r="125" fill="#5acbd5" opacity=".25" filter="url(#blur)"/>
+<path d="M0 275 C230 215 330 355 560 275 S920 190 1200 250" fill="none" stroke="url(#accent)" stroke-width="2" opacity=".45"/>
+<text x="76" y="125" fill="#666184" font-family="Arial, sans-serif" font-size="19" letter-spacing="5">HELLO, WORLD</text>
+<text x="72" y="195" fill="#17142b" font-family="Arial, sans-serif" font-size="64" font-weight="700">VAIBHAV</text>
+<rect x="76" y="222" width="78" height="5" rx="2.5" fill="url(#accent)"/>
+<text x="76" y="270" fill="#45425d" font-family="Arial, sans-serif" font-size="23">Python  •  AI/ML  •  Generative AI  •  RAG</text>
+<g fill="none" stroke="#8569d6" opacity=".6" stroke-width="2"><circle cx="1050" cy="170" r="64"/><circle cx="1050" cy="170" r="88" stroke-dasharray="5 12"/><path d="M1050 82v-24m0 200v-24m88-64h24m-224 0h24"/></g>
+<circle cx="1050" cy="170" r="10" fill="#0796a8"/>
+</svg>
